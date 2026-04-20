@@ -1,5 +1,10 @@
-## Hi there 👋
+### Hi, I'm Ali 👋
 
+LLM engineer in Milan. Building AI at Competitoor.
+Master's at Politecnico di Milano.
+
+🌐 [eyenpi.com](https://eyenpi.com) · 💼
+[LinkedIn](https://www.linkedin.com/in/ali-nabipour)
 <!--
 **eyenpi/eyenpi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
